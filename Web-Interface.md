@@ -1,3 +1,5 @@
+![Full Mesh](images/full_mesh.png)
+
 # Web Interface
 
 The Nucleus V1 includes an onboard web interface accessible at `<node IP>:5000` that provides monitoring and control capabilities.
