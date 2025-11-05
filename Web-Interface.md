@@ -15,7 +15,7 @@ BATMAN-adv creates a layer 2 connection so statistics are based on MAC addresses
 
 - **Connected Device MAC Address**: The MAC address of the connected device
 - **Last Seen**: Time since the last OGM message from that node
-- **Estimated Data Throughput**: The estimated data throughput for that connection
+- **Throughput**: Batman's estimate of the connection throughput (could vary from actual throughput)
 - **Next Hop**: The next hop to get to that node
   - If there is a direct connection, the next hop will be the end node's MAC
   - If the connection is moving through another node, that node's MAC address will show in the next hop section
